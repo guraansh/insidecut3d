@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InsideCut 3D Studio — See How Everything Actually Works</title>
+  <style>
+    :root { --bg: #070e1c; --card: #0f1c33; --accent: #38bdf8; --text: #f1f5f9; --muted: #94a3b8; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #132847 0%, var(--bg) 60%);
+      color: var(--text); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 32px 20px;
+    }
+    .wrap { max-width: 720px; width: 100%; background: rgba(15, 28, 51, 0.85); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 20px; padding: 40px 36px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); }
+    h1 { margin: 0 0 8px; font-size: 2.2rem; letter-spacing: 0.04em; }
+    h1 span { color: var(--accent); }
+    .tagline { color: var(--accent); font-weight: 600; letter-spacing: 0.12em; font-size: 0.85rem; text-transform: uppercase; margin-bottom: 24px; }
+    p { line-height: 1.7; color: #cbd5e1; margin: 0 0 16px; }
+    .box { background: rgba(7, 14, 28, 0.7); border: 1px solid rgba(148, 163, 184, 0.18); border-radius: 12px; padding: 18px 20px; margin: 22px 0; }
+    .box h2 { margin: 0 0 8px; font-size: 1.05rem; color: #fff; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+    a.btn { display: inline-block; padding: 12px 20px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    a.primary { background: var(--accent); color: #04101c; }
+    a.secondary { border: 1px solid rgba(56, 189, 248, 0.45); color: var(--text); }
+    footer { margin-top: 28px; font-size: 0.85rem; color: var(--muted); border-top: 1px solid rgba(148, 163, 184, 0.15); padding-top: 16px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>INSIDECUT <span>3D</span> STUDIO</h1>
+    <div class="tagline">See How Everything Actually Works</div>
+    <p><strong>InsideCut 3D</strong> creates short-form 3D animated educational explainers slicing open the human body, everyday machines, physics, and hidden engineering.</p>
+    <div class="box">
+      <h2>About the InsideCut 3D Studio Publishing Tool</h2>
+      <p style="margin:0;">InsideCut 3D Studio is a private, single-creator desktop production utility used exclusively by the channel owner to render 3D educational Shorts via Google Colab runtimes and schedule completed videos directly to our official YouTube channel (<strong>@InsideCut3D</strong>) using YouTube Data API v3.</p>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="https://www.youtube.com/@InsideCut3D" target="_blank" rel="noopener">Visit @InsideCut3D on YouTube</a>
+      <a class="btn secondary" href="privacy.html">Privacy Policy &amp; API Disclosure</a>
+    </div>
+    <footer>
+      &copy; 2026 InsideCut 3D &middot; Contact: <a href="mailto:explainsmo@gmail.com" style="color:#7dd3fc;">explainsmo@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
